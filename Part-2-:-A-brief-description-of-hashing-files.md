@@ -1,11 +1,3 @@
----
-layout: post
-category : Google Summer of Code
-tagline: "Part 2 :A Brief Description of Hashing Files"
-tags : [gsoc, log ]
----
-
-
 #A Brief Description of Hashing Files
 This week task consisted of analysis present hashing scheme and coding style in the linux XIA source code. I have will be writing a brief description of the concept i understood. The functions defined int the source code resembles analogously to 3 primitive function in hashing
 INSERT , DELETE , LOOKUP  
