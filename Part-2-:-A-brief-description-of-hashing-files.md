@@ -1,5 +1,5 @@
 #A Brief Description of Hashing Files
-This week task consisted of analysis present hashing scheme and coding style in the linux XIA source code. I have will be writing a brief description of the concept i understood. The functions defined int the source code resembles analogously to 3 primitive function in hashing
+This week my task consisted of analysing the present hashing scheme and coding style in the linux XIA source code. I will be writing a brief description of the concept I understood. The functions defined in the source code resembles analogously to 3 primitive function in hashing
 INSERT , DELETE , LOOKUP  
 ##insert
 ###vxidty.c
@@ -11,7 +11,7 @@ Functions Used : there two main Functions in this file
 `
 int vxt_register_xidty(xid_type_t ty)
 ` :
-This function inserts the xid_type in to the form old map to the new map. to understand how it works we will understand the currunt code step by step.
+This function inserts the xid_type in to the form old map to the new map, to understand how it works we will understand the currunt code step by step.
 ```c
 int vxt_register_xidty(xid_type_t ty)
 {
@@ -63,7 +63,7 @@ It follows a locking mechanism which prevents function from operating on same me
 	synchronize_rcu();
 ```
 As previously explained lock and key mechanism used on the maps, this section act as a critical section to the function.
-a `new_map` is initialized and then an `entry` point is made which act as a head of the hopscotch map. entry values are filled with @ty data and a index value ret.
+a `new_map` is initialized and then an `entry` point is made which act as a head of the map. entry values are filled with @ty data and a index value ret.
 
 ```c
 out:
